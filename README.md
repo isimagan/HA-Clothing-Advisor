@@ -1,29 +1,14 @@
 # HA Clothing Advisor
 
+> **Withdrawn — 2026-11-30:** This project has been withdrawn from distribution
+> through Home Assistant Marketplace and is planned for deletion from GitHub.
+> The Marketplace manifest (`hacs.json`) has been removed. Existing installed
+> copies are not automatically uninstalled. Do not use this repository for new
+> installations; the documentation below is retained for reference.
+
 A provider-independent Home Assistant custom integration that combines current
 conditions and forecasts from any compatible `weather.*` entity into a useful,
 layer-aware clothing recommendation.
-
-## Installation with HACS
-
-1. Open HACS in Home Assistant.
-2. Select **Integrations**, open the menu, and choose **Custom repositories**.
-3. Add `https://github.com/isimagan/HA-Clothing-Advisor` as an **Integration**.
-4. Install **HA Clothing Advisor** and restart Home Assistant.
-5. Go to **Settings → Devices & services → Add integration** and search for
-   **HA Clothing Advisor**.
-
-The setup wizard guides you through three steps:
-
-1. Select a `weather.*` entity.
-2. Review a compatibility report for temperature, forecast, apparent
-   temperature, wind, precipitation, gusts, and UV data.
-3. Choose a temperature profile. Selecting **Custom** opens a separate page
-   where each clothing threshold can be adjusted.
-
-The selected entity must provide a current temperature and at least one
-supported forecast type. Hourly forecasts give the best results; twice-daily
-and daily forecasts are supported with reduced precision.
 
 ## Dashboard card
 
@@ -111,16 +96,10 @@ entity, can be changed later from the integration's **Configure** dialog without
 removing and re-adding it. The look-ahead period is changed through its select
 entity or the card detail view rather than the configuration dialog.
 
-## Manual installation
-
-Copy `custom_components/clothing_advisor` into the `custom_components`
-directory in your Home Assistant configuration, restart Home Assistant, and
-add the integration from **Settings → Devices & services**.
-
 ## Development
 
-The repository is checked by both HACS validation and Hassfest on every push,
-pull request, and on a daily schedule.
+The retained source is checked by automated tests and Hassfest. Marketplace/HACS
+validation has been removed because this project has been withdrawn.
 
 ## License
 
